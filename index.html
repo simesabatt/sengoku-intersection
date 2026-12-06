@@ -28,6 +28,8 @@
         --tetsu-deep: #37434b;
         --momiji: #a85b2a;
         --momiji-deep: #8a4519;
+        --ishida: #2f6db3;
+        --ishida-deep: #1f5289;
         --tag-fact-bg: #ece5d3;
         --tag-legend-bg: #f3ddd2;
         --shadow: 0 1px 2px rgba(43, 34, 20, .08), 0 10px 28px rgba(43, 34, 20, .08);
@@ -54,6 +56,8 @@
           --tetsu-deep: #aec2cd;
           --momiji: #c07a45;
           --momiji-deep: #d99a63;
+          --ishida: #5b93cf;
+          --ishida-deep: #93bde9;
           --tag-fact-bg: #322c22;
           --tag-legend-bg: #3d2a22;
           --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
@@ -206,6 +210,7 @@
       .chip[data-person="oribe"] .kamon { color: var(--asago-deep); }
       .chip[data-person="yoshiaki"] .kamon { color: var(--tetsu-deep); }
       .chip[data-person="geni"] .kamon { color: var(--momiji-deep); }
+      .chip[data-person="mitsunari"] .kamon { color: var(--ishida-deep); }
       .chip[aria-pressed="true"] .kamon { color: currentColor; }
       .chip[data-person="keiji"] .dot { background: var(--shu); box-shadow: 0 5px 0 -3.5px var(--shu); }
       .chip[data-person="oribe"] .dot { background: var(--asago); box-shadow: 0 5px 0 -3.5px var(--asago-deep); }
@@ -216,6 +221,8 @@
       .chip[data-person="yoshiaki"][aria-pressed="true"] { background: var(--tetsu-deep); border-color: var(--tetsu-deep); color: #fff; }
       .chip[data-person="geni"] .dot { background: var(--momiji); box-shadow: 0 5px 0 -3.5px var(--momiji-deep); }
       .chip[data-person="geni"][aria-pressed="true"] { background: var(--momiji); border-color: var(--momiji); color: #fff; }
+      .chip[data-person="mitsunari"] .dot { background: var(--ishida); box-shadow: 0 5px 0 -3.5px var(--ishida-deep); }
+      .chip[data-person="mitsunari"][aria-pressed="true"] { background: var(--ishida); border-color: var(--ishida); color: #fff; }
       .chip[aria-pressed="true"] .dot { background: currentColor; box-shadow: 0 5px 0 -3.5px currentColor; }
       .chip:focus-visible, a:focus-visible { outline: 3px solid var(--shu); outline-offset: 2px; }
       .filter-note { font-size: 13px; color: var(--ink-soft); margin: 12px 0 0; min-height: 1.6em; }
@@ -273,6 +280,8 @@
       .timeline.filtering .node.hit .medal.m-tetsu { border-color: var(--tetsu); color: var(--tetsu-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--tetsu) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
       .medal.m-momiji { border-color: var(--momiji); color: var(--momiji-deep); box-shadow: 0 1px 4px rgba(43, 34, 20, .18), inset 0 0 0 3px var(--paper), inset 0 0 0 4.5px color-mix(in srgb, var(--momiji) 45%, transparent); }
       .timeline.filtering .node.hit .medal.m-momiji { border-color: var(--momiji); color: var(--momiji-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--momiji) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
+      .medal.m-ishida { border-color: var(--ishida); color: var(--ishida-deep); box-shadow: 0 1px 4px rgba(43, 34, 20, .18), inset 0 0 0 3px var(--paper), inset 0 0 0 4.5px color-mix(in srgb, var(--ishida) 45%, transparent); }
+      .timeline.filtering .node.hit .medal.m-ishida { border-color: var(--ishida); color: var(--ishida-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ishida) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
       .node .branch {
         position: absolute; left: 58px; top: 32px; width: 20px; height: 2.5px;
         background: var(--spine); border-radius: 2px;
@@ -306,6 +315,7 @@
       .pname.c-oribe .kamon { color: var(--asago-deep); }
       .pname.c-yoshiaki .kamon { color: var(--tetsu-deep); }
       .pname.c-geni .kamon { color: var(--momiji-deep); }
+      .pname.c-mitsunari .kamon { color: var(--ishida-deep); }
       .theme-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 10px; }
       .theme {
         font-family: "Yuji Syuku", serif; font-size: clamp(38px, 9.5vw, 48px); line-height: 1.15;
@@ -315,6 +325,7 @@
       .theme.t-neutral { border-bottom-color: var(--line); }
       .theme.t-tetsu { border-bottom-color: var(--tetsu); }
       .theme.t-momiji { border-bottom-color: var(--momiji); }
+      .theme.t-ishida { border-bottom-color: var(--ishida); }
       /* 判子風タグ：史実＝角印、伝承＝丸印 */
       .tag {
         font-family: "Zen Kaku Gothic New", sans-serif;
@@ -492,6 +503,13 @@
             <circle cx="61.6" cy="57.5" r="2.9"/><circle cx="70.4" cy="57.5" r="2.9"/><circle cx="66" cy="65" r="2.9"/>
           </g>
         </g>
+        <g id="k-kuyo">
+          <g fill="currentColor">
+            <circle cx="50" cy="50" r="11"/>
+            <circle cx="50" cy="20" r="9"/><circle cx="71.2" cy="28.8" r="9"/><circle cx="80" cy="50" r="9"/><circle cx="71.2" cy="71.2" r="9"/>
+            <circle cx="50" cy="80" r="9"/><circle cx="28.8" cy="71.2" r="9"/><circle cx="20" cy="50" r="9"/><circle cx="28.8" cy="28.8" r="9"/>
+          </g>
+        </g>
         <g id="k-oribe">
           <rect x="18" y="33" width="64" height="6.5" fill="currentColor"/>
           <rect x="18" y="46.75" width="64" height="6.5" fill="currentColor"/>
@@ -533,6 +551,7 @@
             <button type="button" class="chip" data-person="yusai" aria-pressed="false"><span class="kamon" role="img" aria-label="細川家・松毬菱"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-matsukasa"></use></svg></span>細川幽斎</button>
             <button type="button" class="chip" data-person="oribe" aria-pressed="false"><span class="kamon" role="img" aria-label="古田家・三引両"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-oribe"></use></svg></span>古田織部</button>
             <button type="button" class="chip" data-person="kanetsugu" aria-pressed="false"><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</button>
+            <button type="button" class="chip" data-person="mitsunari" aria-pressed="false"><span class="kamon" role="img" aria-label="石田家・九曜紋"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-kuyo"></use></svg></span>石田三成</button>
             <button type="button" class="chip" data-person="yoshiaki" aria-pressed="false"><span class="kamon" role="img" aria-label="最上家・丸に二つ引き"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-mogami"></use></svg></span>最上義光</button>
             <button type="button" class="chip" data-person="geni" aria-pressed="false"><span class="kamon" role="img" aria-label="前田家・花橘"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-tachibana"></use></svg></span>前田玄以</button>
           </div>
@@ -659,6 +678,37 @@
             </div>
           </article>
 
+          <article class="node" data-persons="kanetsugu mitsunari">
+            <span class="medallions"><span class="medal "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span></span><span class="medal m-ishida"><span class="kamon" role="img" aria-label="石田家・九曜紋"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-kuyo"></use></svg></span></span></span><span class="branch" aria-hidden="true"></span>
+            <div class="card">
+              <p class="year">1599年（慶長4年） <span class="place">京</span></p>
+              <p class="persons"><span class="pname "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</span><span class="x">×</span><span class="pname c-mitsunari"><span class="kamon" role="img" aria-label="石田家・九曜紋"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-kuyo"></use></svg></span>石田三成</span></p>
+              <p class="band-note">蟄居した三成が娘を兼続に託した京での別れを、預かる側と託す側、二つの視点で語る。</p>
+              <div class="stories s2">
+              <div class="story">
+                <p class="who"><span class="pname "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</span></p>
+                <div class="theme-row">
+                  <span class="theme t-neutral">預荷</span>
+                  <span class="tag">史実</span>
+                </div>
+                <div class="links">
+                  <span class="pending">準備中</span>
+                </div>
+              </div>
+              <div class="story">
+                <p class="who"><span class="pname c-mitsunari"><span class="kamon" role="img" aria-label="石田家・九曜紋"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-kuyo"></use></svg></span>石田三成</span></p>
+                <div class="theme-row">
+                  <span class="theme t-ishida">低頭</span>
+                  <span class="tag">史実</span>
+                </div>
+                <div class="links">
+                  <span class="pending">準備中</span>
+                </div>
+              </div>
+              </div>
+            </div>
+          </article>
+
           <article class="node keiji" data-persons="keiji kanetsugu yoshiaki">
             <span class="medallions"><span class="medal m-shu"><span class="kamon" role="img" aria-label="前田家・加賀梅鉢"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-maeda"></use></svg></span></span><span class="medal "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span></span><span class="medal m-tetsu"><span class="kamon" role="img" aria-label="最上家・丸に二つ引き"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-mogami"></use></svg></span></span></span><span class="branch" aria-hidden="true"></span>
             <div class="card">
@@ -716,7 +766,7 @@
         var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
         var nodes = Array.prototype.slice.call(timeline.querySelectorAll('.node'));
         var names = {
-          all: null, keiji: '前田慶次', yusai: '細川幽斎', oribe: '古田織部', kanetsugu: '直江兼続', yoshiaki: '最上義光', geni: '前田玄以'
+          all: null, keiji: '前田慶次', yusai: '細川幽斎', oribe: '古田織部', kanetsugu: '直江兼続', mitsunari: '石田三成', yoshiaki: '最上義光', geni: '前田玄以'
         };
 
         function apply(person) {
