@@ -30,6 +30,8 @@
         --momiji-deep: #8a4519;
         --ishida: #2f6db3;
         --ishida-deep: #1f5289;
+        --kon: #1f3a5f;
+        --kon-deep: #152a47;
         --tag-fact-bg: #ece5d3;
         --tag-legend-bg: #f3ddd2;
         --shadow: 0 1px 2px rgba(43, 34, 20, .08), 0 10px 28px rgba(43, 34, 20, .08);
@@ -58,6 +60,8 @@
           --momiji-deep: #d99a63;
           --ishida: #5b93cf;
           --ishida-deep: #93bde9;
+          --kon: #5b7ca6;
+          --kon-deep: #93aed3;
           --tag-fact-bg: #322c22;
           --tag-legend-bg: #3d2a22;
           --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
@@ -211,6 +215,7 @@
       .chip[data-person="yoshiaki"] .kamon { color: var(--tetsu-deep); }
       .chip[data-person="geni"] .kamon { color: var(--momiji-deep); }
       .chip[data-person="mitsunari"] .kamon { color: var(--ishida-deep); }
+      .chip[data-person="kagekatsu"] .kamon { color: var(--kon-deep); }
       .chip[aria-pressed="true"] .kamon { color: currentColor; }
       .chip[data-person="keiji"] .dot { background: var(--shu); box-shadow: 0 5px 0 -3.5px var(--shu); }
       .chip[data-person="oribe"] .dot { background: var(--asago); box-shadow: 0 5px 0 -3.5px var(--asago-deep); }
@@ -223,6 +228,7 @@
       .chip[data-person="geni"][aria-pressed="true"] { background: var(--momiji); border-color: var(--momiji); color: #fff; }
       .chip[data-person="mitsunari"] .dot { background: var(--ishida); box-shadow: 0 5px 0 -3.5px var(--ishida-deep); }
       .chip[data-person="mitsunari"][aria-pressed="true"] { background: var(--ishida); border-color: var(--ishida); color: #fff; }
+      .chip[data-person="kagekatsu"][aria-pressed="true"] { background: var(--kon-deep); border-color: var(--kon-deep); color: #fff; }
       .chip[aria-pressed="true"] .dot { background: currentColor; box-shadow: 0 5px 0 -3.5px currentColor; }
       .chip:focus-visible, a:focus-visible { outline: 3px solid var(--shu); outline-offset: 2px; }
       .filter-note { font-size: 13px; color: var(--ink-soft); margin: 12px 0 0; min-height: 1.6em; }
@@ -282,6 +288,8 @@
       .timeline.filtering .node.hit .medal.m-momiji { border-color: var(--momiji); color: var(--momiji-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--momiji) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
       .medal.m-ishida { border-color: var(--ishida); color: var(--ishida-deep); box-shadow: 0 1px 4px rgba(43, 34, 20, .18), inset 0 0 0 3px var(--paper), inset 0 0 0 4.5px color-mix(in srgb, var(--ishida) 45%, transparent); }
       .timeline.filtering .node.hit .medal.m-ishida { border-color: var(--ishida); color: var(--ishida-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ishida) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
+      .medal.m-kon { border-color: var(--kon); color: var(--kon-deep); box-shadow: 0 1px 4px rgba(43, 34, 20, .18), inset 0 0 0 3px var(--paper), inset 0 0 0 4.5px color-mix(in srgb, var(--kon) 45%, transparent); }
+      .timeline.filtering .node.hit .medal.m-kon { border-color: var(--kon); color: var(--kon-deep); box-shadow: 0 0 0 3px color-mix(in srgb, var(--kon) 35%, transparent), 0 1px 4px rgba(43, 34, 20, .18); }
       .node .branch {
         position: absolute; left: 58px; top: 32px; width: 20px; height: 2.5px;
         background: var(--spine); border-radius: 2px;
@@ -316,6 +324,7 @@
       .pname.c-yoshiaki .kamon { color: var(--tetsu-deep); }
       .pname.c-geni .kamon { color: var(--momiji-deep); }
       .pname.c-mitsunari .kamon { color: var(--ishida-deep); }
+      .pname.c-kagekatsu .kamon { color: var(--kon-deep); }
       .theme-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 10px; }
       .theme {
         font-family: "Yuji Syuku", serif; font-size: clamp(38px, 9.5vw, 48px); line-height: 1.15;
@@ -326,6 +335,7 @@
       .theme.t-tetsu { border-bottom-color: var(--tetsu); }
       .theme.t-momiji { border-bottom-color: var(--momiji); }
       .theme.t-ishida { border-bottom-color: var(--ishida); }
+      .theme.t-kon { border-bottom-color: var(--kon); }
       /* 判子風タグ：史実＝角印、伝承＝丸印 */
       .tag {
         font-family: "Zen Kaku Gothic New", sans-serif;
@@ -550,6 +560,7 @@
             <button type="button" class="chip" data-person="keiji" aria-pressed="false"><span class="kamon" role="img" aria-label="前田家・加賀梅鉢"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-maeda"></use></svg></span>前田慶次</button>
             <button type="button" class="chip" data-person="yusai" aria-pressed="false"><span class="kamon" role="img" aria-label="細川家・松毬菱"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-matsukasa"></use></svg></span>細川幽斎</button>
             <button type="button" class="chip" data-person="oribe" aria-pressed="false"><span class="kamon" role="img" aria-label="古田家・三引両"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-oribe"></use></svg></span>古田織部</button>
+            <button type="button" class="chip" data-person="kagekatsu" aria-pressed="false"><span class="kamon" role="img" aria-label="上杉家・竹に雀"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-uesugi"></use></svg></span>上杉景勝</button>
             <button type="button" class="chip" data-person="kanetsugu" aria-pressed="false"><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</button>
             <button type="button" class="chip" data-person="mitsunari" aria-pressed="false"><span class="kamon" role="img" aria-label="石田家・九曜紋"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-kuyo"></use></svg></span>石田三成</button>
             <button type="button" class="chip" data-person="yoshiaki" aria-pressed="false"><span class="kamon" role="img" aria-label="最上家・丸に二つ引き"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-mogami"></use></svg></span>最上義光</button>
@@ -560,6 +571,37 @@
 
         <div class="timeline" id="timeline">
           <p class="era">天正 ― TENSHŌ</p>
+
+          <article class="node" data-persons="kagekatsu kanetsugu">
+            <span class="medallions"><span class="medal m-kon"><span class="kamon" role="img" aria-label="上杉家・竹に雀"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-uesugi"></use></svg></span></span><span class="medal "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span></span></span><span class="branch" aria-hidden="true"></span>
+            <div class="card">
+              <p class="year">1581年（天正9年） <span class="place">越後・春日山城</span></p>
+              <p class="persons"><span class="pname c-kagekatsu"><span class="kamon" role="img" aria-label="上杉家・竹に雀"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-uesugi"></use></svg></span>上杉景勝</span><span class="x">×</span><span class="pname "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</span></p>
+              <p class="band-note">刃傷で当主を失った直江の名跡を、沙汰する側と継ぐ側、二つの視点で語る。</p>
+              <div class="stories s2">
+              <div class="story">
+                <p class="who"><span class="pname "><span class="kamon" role="img" aria-label="直江家・三盛亀甲"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-naoe"></use></svg></span>直江兼続</span></p>
+                <div class="theme-row">
+                  <span class="theme t-neutral">与六</span>
+                  <span class="tag">史実</span>
+                </div>
+                <div class="links">
+                  <span class="pending">準備中</span>
+                </div>
+              </div>
+              <div class="story">
+                <p class="who"><span class="pname c-kagekatsu"><span class="kamon" role="img" aria-label="上杉家・竹に雀"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-uesugi"></use></svg></span>上杉景勝</span></p>
+                <div class="theme-row">
+                  <span class="theme t-kon">名跡</span>
+                  <span class="tag">史実</span>
+                </div>
+                <div class="links">
+                  <span class="pending">準備中</span>
+                </div>
+              </div>
+              </div>
+            </div>
+          </article>
 
           <article class="node keiji" data-persons="keiji yusai oribe">
             <span class="medallions"><span class="medal m-shu"><span class="kamon" role="img" aria-label="前田家・加賀梅鉢"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-maeda"></use></svg></span></span><span class="medal "><span class="kamon" role="img" aria-label="細川家・松毬菱"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-matsukasa"></use></svg></span></span><span class="medal m-asago"><span class="kamon" role="img" aria-label="古田家・三引両"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#k-oribe"></use></svg></span></span></span><span class="branch" aria-hidden="true"></span>
