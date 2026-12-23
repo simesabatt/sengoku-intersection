@@ -591,7 +591,7 @@ function textOn(hex){ return luminance(hex) > 0.62 ? "#221d16" : "#fffcf2"; }
 function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]}); }
 
 // あいうえお順（読みに基づく表示順）
-var CHIP_ORDER = ["石田三成","奥村永福","上杉景勝","小松姫","佐々成政","真田信之","直江兼続","豊臣秀長","豊臣秀吉","古田織部","細川幽斎","本多忠勝","前田慶次","前田玄以","前田利家","最上義光"];
+var CHIP_ORDER = ["石田三成","上杉景勝","奥村永福","小松姫","佐々成政","真田信之","直江兼続","豊臣秀長","豊臣秀吉","古田織部","細川幽斎","本多忠勝","前田慶次","前田玄以","前田利家","最上義光"];
 var orderedPersons = CHIP_ORDER.map(function(n){ return personMap[n]; }).filter(Boolean);
 // 万一順序表に無い人物があれば末尾に追加
 DATA.persons.forEach(function(p){ if(orderedPersons.indexOf(p)===-1) orderedPersons.push(p); });
