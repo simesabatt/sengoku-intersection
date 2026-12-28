@@ -557,13 +557,22 @@ var KAMON = {
   "最上義光": "k-mogami",
   "佐々成政": "k-sassa",
   "奥村永福": "k-okumura",
-  "真田信之": "k-rokumonsen"
+  "真田信之": "k-rokumonsen",
+  "竹中半兵衛": "img-hanbei",
+  "黒田如水": "img-kanbei",
+  "荒木村重": "img-murashige"
+};
+var KAMON_IMG = {
+  "img-hidenaga": "images/kamon-mask.png",
+  "img-hanbei": "images/kamon-hanbei.png",
+  "img-kanbei": "images/kamon-kanbei.png",
+  "img-murashige": "images/kamon-murashige.png"
 };
 function kamonHtml(name, size, color){
   var id = KAMON[canonical(name)];
   if(!id) return "";
-  if(id==="img-hidenaga"){
-    return '<span class="kamon-img" style="width:'+size+'px;height:'+size+'px;color:'+esc(color)+'" aria-hidden="true"></span>';
+  if(KAMON_IMG[id]){
+    return '<span class="kamon-img" style="width:'+size+'px;height:'+size+'px;color:'+esc(color)+';-webkit-mask-image:url(\''+KAMON_IMG[id]+'\');mask-image:url(\''+KAMON_IMG[id]+'\')" aria-hidden="true"></span>';
   }
   return '<svg class="kamon-ic" width="'+size+'" height="'+size+'" viewBox="0 0 100 100" style="color:'+esc(color)+'" aria-hidden="true"><use href="#'+id+'"></use></svg>';
 }
