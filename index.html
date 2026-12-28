@@ -545,17 +545,17 @@ DATA.persons.forEach(function(p){ personMap[p.name]=p; });
 // 家紋風チップ：人物（正規名）と紋の対応。秀長は五七桐の画像マスクを使う
 var KAMON = {
   "石田三成": "k-kuyo",
-  "上杉景勝": "k-uesugi",
+  "上杉景勝": "img-kagekatsu",
   "直江兼続": "k-naoe",
-  "豊臣秀吉": "k-kiri",
+  "豊臣秀吉": "img-hideyoshi",
   "豊臣秀長": "img-hidenaga",
   "古田織部": "k-oribe",
-  "細川幽斎": "k-matsukasa",
+  "細川幽斎": "img-yusai",
   "前田慶次": "k-maeda",
-  "前田玄以": "k-tachibana",
+  "前田玄以": "img-geni",
   "前田利家": "k-maeda",
   "最上義光": "k-mogami",
-  "佐々成政": "k-sassa",
+  "佐々成政": "img-sassa",
   "奥村永福": "img-nagafuku",
   "真田信之": "k-rokumonsen",
   "竹中半兵衛": "img-hanbei",
@@ -567,7 +567,12 @@ var KAMON_IMG = {
   "img-hanbei": "images/kamon-hanbei.png",
   "img-kanbei": "images/kamon-kanbei.png",
   "img-murashige": "images/kamon-murashige.png",
-  "img-nagafuku": "images/kamon-nagafuku.png"
+  "img-nagafuku": "images/kamon-nagafuku.png",
+  "img-kagekatsu": "images/kamon-kagekatsu.png",
+  "img-sassa": "images/kamon-sassa.png",
+  "img-hideyoshi": "images/kamon-hideyoshi.png",
+  "img-yusai": "images/kamon-yusai.png",
+  "img-geni": "images/kamon-geni.png"
 };
 function kamonHtml(name, size, color){
   var id = KAMON[canonical(name)];
